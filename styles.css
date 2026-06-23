@@ -228,7 +228,11 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 }
 .header__nav a:hover { color: var(--red); }
 
-.header__cta { margin-left: 8px; }
+.header__phones { display: flex; gap: 8px; margin-left: 8px; }
+.header__cta { }
+.btn--call-2 { background: var(--blue); }
+.btn--call-2:hover { background: var(--blue-dark); }
+.contact-btns { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
 
 /* Hamburger */
 .hamburger {
@@ -1169,7 +1173,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 
 @media (max-width: 768px) {
   .header__nav { display: none; }
-  .header__cta { display: none; }
+  .header__phones { display: none; }
   .hamburger { display: flex; }
 
   .hero__content { padding: 60px 24px; }

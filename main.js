@@ -7,27 +7,36 @@
 
   /* ---- Config ---- */
   const CONFIG = {
-    phone:          '+34911234567',       // ← actualizar con número real
-    whatsapp:       '34911234567',        // ← mismo número sin + ni espacios
+    phone1:         '+34632674438',
+    phone2:         '+34603530541',
+    whatsapp1:      '34632674438',
+    whatsapp2:      '34603530541',
     whatsappMsg:    'Hola, necesito un cerrajero urgente. ¿Pueden ayudarme?',
     fbUrl:          'https://www.facebook.com/24hcerrajero.es',
-    /* Mapa — rellenar cuando se confirme la dirección */
-    locationName:   'España',            // ← ej: "Calle Mayor 15, Madrid"
-    locationCoords: 'Dirección por confirmar', // ← ej: "40.4168° N, 3.7038° W"
-    mapEmbedUrl:    '',                  // ← se genera automáticamente al recibir la dirección
+    locationName:   'España',
+    locationCoords: 'Dirección por confirmar',
+    mapEmbedUrl:    '',
   };
 
   /* ---- WhatsApp URL builder ---- */
-  function buildWhatsAppUrl() {
+  function buildWhatsAppUrl(number) {
     const msg = encodeURIComponent(CONFIG.whatsappMsg);
-    return `https://wa.me/${CONFIG.whatsapp}?text=${msg}`;
+    return `https://wa.me/${number}?text=${msg}`;
   }
 
   /* ---- Patch all WhatsApp anchors ---- */
   function initWhatsApp() {
-    const url = buildWhatsAppUrl();
+    /* Los enlaces genéricos #whatsapp-link van al primer número */
+    const url1 = buildWhatsAppUrl(CONFIG.whatsapp1);
     document.querySelectorAll('a[href="#whatsapp-link"]').forEach(el => {
-      el.href   = url;
+      el.href   = url1;
+      el.target = '_blank';
+      el.rel    = 'noopener noreferrer';
+    });
+    /* Los específicos del segundo número */
+    const url2 = buildWhatsAppUrl(CONFIG.whatsapp2);
+    document.querySelectorAll('a[href="#whatsapp-link-2"]').forEach(el => {
+      el.href   = url2;
       el.target = '_blank';
       el.rel    = 'noopener noreferrer';
     });
@@ -240,14 +249,18 @@
     observer.observe(footer);
   }
 
-  /* ---- Phone number updater (swap placeholder with real number) ---- */
+  /* ---- Phone number updater ---- */
   function updatePhoneLinks() {
-    document.querySelectorAll(`a[href="tel:+34911234567"]`).forEach(el => {
-      el.href = `tel:${CONFIG.phone}`;
-      // Update visible text if it contains placeholder number
+    /* Reemplaza todos los placeholders con el número 1 */
+    document.querySelectorAll('a[href="tel:+34911234567"]').forEach(el => {
+      el.href = `tel:${CONFIG.phone1}`;
       if (el.textContent.trim() === '+34 911 234 567') {
-        el.textContent = CONFIG.phone.replace(/(\+\d{2})(\d{3})(\d{3})(\d{3})/, '$1 $2 $3 $4');
+        el.textContent = '+34 632 67 44 38';
       }
+    });
+    /* Activa los enlaces del número 2 */
+    document.querySelectorAll('a[href="tel:PHONE2"]').forEach(el => {
+      el.href = `tel:${CONFIG.phone2}`;
     });
   }
 
