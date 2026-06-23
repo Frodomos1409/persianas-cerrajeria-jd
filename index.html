@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cerrajería Víctor 24h – Cerrajero de urgencias, apertura de puertas, cierres y persianas en España. Llama ahora." />
+  <meta name="keywords" content="cerrajero 24 horas, cerrajería urgencias España, apertura puertas, reparación cierres, persianas" />
+  <title>Cerrajería Víctor 24h – Cerrajero de Urgencias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Cerrajería Víctor inicio">
+        <div class="logo__icon">
+          <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Llave / C -->
+            <path d="M30 4C16.7 4 6 14.7 6 28c0 7.8 3.6 14.7 9.2 19.3L6 56h12l3-6h4l3 6h12V44.8C45.8 40.5 48 34.5 48 28c0-13.3-10.7-24-18-24z" fill="#CC1A1A"/>
+            <!-- V interior -->
+            <text x="50%" y="36" dominant-baseline="middle" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="20" fill="#1A3A6E">V</text>
+          </svg>
+        </div>
+        <div class="logo__text">
+          <span class="logo__name">Cerrajería <strong>Víctor</strong></span>
+          <span class="logo__badge">24 HORAS</span>
+        </div>
+      </a>
+
+      <nav class="header__nav" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+
+      <a href="tel:+34911234567" class="btn btn--call header__cta" id="header-call-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <span>Llamar ahora</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <a href="#servicios" class="mobile-nav__link">Servicios</a>
+      <a href="#nosotros" class="mobile-nav__link">Nosotros</a>
+      <a href="#ubicacion" class="mobile-nav__link">Ubicación</a>
+      <a href="tel:+34911234567" class="btn btn--call mobile-nav__cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Llamar ahora
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__overlay"></div>
+      <div class="hero__pattern"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__badge-top">
+        <span class="pulse"></span>
+        Disponible ahora mismo
+      </div>
+      <h1 class="hero__title">
+        Cerrajería Víctor
+        <span class="hero__title--accent">24 Horas</span>
+      </h1>
+      <p class="hero__subtitle">
+        Tu cerrajero de confianza en España. Urgencias, apertura de puertas,
+        cierres, persianas y estructuras. Respuesta en minutos.
+      </p>
+
+      <div class="hero__stars" aria-label="4.2 sobre 5 estrellas en Google">
+        <div class="stars">
+          <span class="star star--full">★</span>
+          <span class="star star--full">★</span>
+          <span class="star star--full">★</span>
+          <span class="star star--full">★</span>
+          <span class="star star--half">★</span>
+        </div>
+        <span class="hero__rating-text"><strong>4.2/5</strong> en Google · 44 reseñas reales</span>
+      </div>
+
+      <div class="hero__ctas">
+        <a href="tel:+34911234567" class="btn btn--primary btn--lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Llamar ahora
+        </a>
+        <a href="#whatsapp-link" class="btn btn--whatsapp btn--lg" id="hero-whatsapp-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.556 4.115 1.528 5.84L.057 23.428a.5.5 0 00.515.622l5.786-1.516A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.378l-.36-.214-3.733.979.996-3.636-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+          WhatsApp Urgencia
+        </a>
+      </div>
+
+      <div class="hero__trust">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Respuesta en &lt;15 min
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Profesionales certificados
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          Precio sin sorpresas
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- URGENCIA FLOTANTE (móvil) -->
+  <div class="float-cta" id="float-cta" aria-label="Llamar al cerrajero de urgencia">
+    <a href="tel:+34911234567" class="float-cta__call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    </a>
+    <a href="#whatsapp-link" class="float-cta__whatsapp" id="float-whatsapp-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.556 4.115 1.528 5.84L.057 23.428a.5.5 0 00.515.622l5.786-1.516A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.378l-.36-.214-3.733.979.996-3.636-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+    </a>
+  </div>
+
+  <!-- SERVICIOS -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lo que hacemos</span>
+        <h2 class="section-title">Nuestros Servicios</h2>
+        <p class="section-subtitle">Soluciones rápidas y profesionales para cualquier problema de cerrajería</p>
+      </div>
+
+      <div class="services__grid">
+
+        <div class="service-card service-card--featured">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="15" r="5"/><path d="M13 15h7M18 12v6M11.5 10.5L16 6"/><circle cx="16" cy="6" r="2"/></svg>
+          </div>
+          <div class="service-card__badge">Más solicitado</div>
+          <h3>Cerrajero 24 Horas</h3>
+          <p>Servicio de urgencias disponible las 24 horas, los 7 días de la semana. Abrimos cualquier puerta sin daños en el mínimo tiempo posible.</p>
+          <ul class="service-card__list">
+            <li>Apertura de puertas sin daños</li>
+            <li>Cambio de cerraduras en emergencias</li>
+            <li>Asistencia en menos de 15 minutos</li>
+          </ul>
+          <a href="tel:+34911234567" class="btn btn--primary service-card__cta">Llamar ahora</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <h3>Reparación de Persianas</h3>
+          <p>Reparamos y sustituimos todo tipo de persianas: enrollables, basculantes, de seguridad. Instalación y mantenimiento profesional.</p>
+          <ul class="service-card__list">
+            <li>Persianas enrollables y basculantes</li>
+            <li>Persianas de seguridad</li>
+            <li>Motores y automatismos</li>
+          </ul>
+          <a href="tel:+34911234567" class="btn btn--outline service-card__cta">Solicitar presupuesto</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3>Cierres y Estructuras</h3>
+          <p>Instalación, reparación y sustitución de cierres, bombines y mecanismos de seguridad. Estructuras metálicas a medida.</p>
+          <ul class="service-card__list">
+            <li>Cambio de bombines y cerraduras</li>
+            <li>Puertas blindadas</li>
+            <li>Estructuras metálicas</li>
+          </ul>
+          <a href="tel:+34911234567" class="btn btn--outline service-card__cta">Solicitar presupuesto</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Hogares y Comunidades</h3>
+          <p>Mantenimiento de seguridad para viviendas, comunidades de vecinos y locales comerciales. Contratos de mantenimiento disponibles.</p>
+          <ul class="service-card__list">
+            <li>Portales y accesos comunitarios</li>
+            <li>Mantenimiento preventivo</li>
+            <li>Locales y comercios</li>
+          </ul>
+          <a href="tel:+34911234567" class="btn btn--outline service-card__cta">Solicitar presupuesto</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h2a2 2 0 012 2v7a2 2 0 01-2 2H5a2 2 0 01-2-2v-2"/><line x1="12" y1="17" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+          </div>
+          <h3>Duplicado de Llaves</h3>
+          <p>Copia de todo tipo de llaves: planas, de seguridad, de vehículos, tarjetas magnéticas y mandos de garaje.</p>
+          <ul class="service-card__list">
+            <li>Llaves planas y de seguridad</li>
+            <li>Mandos y tarjetas</li>
+            <li>Llaves de vehículo</li>
+          </ul>
+          <a href="tel:+34911234567" class="btn btn--outline service-card__cta">Solicitar presupuesto</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Cajas Fuertes</h3>
+          <p>Apertura de cajas fuertes bloqueadas, instalación de cajas empotradas y asesoría en soluciones de seguridad para el hogar o empresa.</p>
+          <ul class="service-card__list">
+            <li>Apertura sin daños</li>
+            <li>Instalación y anclaje</li>
+            <li>Cambio de combinación</li>
+          </ul>
+          <a href="tel:+34911234567" class="btn btn--outline service-card__cta">Solicitar presupuesto</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ ELEGIRNOS -->
+  <section class="why" id="nosotros">
+    <div class="container">
+      <div class="why__inner">
+        <div class="why__content">
+          <span class="section-tag">¿Por qué elegirnos?</span>
+          <h2 class="section-title">Más de 10 años<br/>de experiencia</h2>
+          <p class="why__desc">En Cerrajería Víctor llevamos años siendo el cerrajero de confianza de miles de familias y empresas en España. Nuestro equipo de profesionales certificados está siempre disponible para resolver cualquier urgencia.</p>
+
+          <div class="why__features">
+            <div class="why__feature">
+              <div class="why__feature-icon">⚡</div>
+              <div>
+                <strong>Respuesta ultrarrápida</strong>
+                <p>Llegamos en menos de 15 minutos en zona urbana.</p>
+              </div>
+            </div>
+            <div class="why__feature">
+              <div class="why__feature-icon">🔐</div>
+              <div>
+                <strong>Sin daños garantizado</strong>
+                <p>Abrimos sin romper tu cerradura siempre que sea posible.</p>
+              </div>
+            </div>
+            <div class="why__feature">
+              <div class="why__feature-icon">💶</div>
+              <div>
+                <strong>Precio cerrado</strong>
+                <p>Te damos el precio antes de empezar. Sin sorpresas.</p>
+              </div>
+            </div>
+            <div class="why__feature">
+              <div class="why__feature-icon">📋</div>
+              <div>
+                <strong>Factura oficial</strong>
+                <p>Emitimos factura y garantía por escrito de todos los trabajos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="why__stats">
+          <div class="stat-card">
+            <div class="stat-card__number">+10</div>
+            <div class="stat-card__label">Años de experiencia</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number">24/7</div>
+            <div class="stat-card__label">Disponibilidad total</div>
+          </div>
+          <div class="stat-card stat-card--accent">
+            <div class="stat-card__number">4.2★</div>
+            <div class="stat-card__label">44 reseñas Google</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__number">+500</div>
+            <div class="stat-card__label">Clientes satisfechos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF / RESEÑAS -->
+  <section class="reviews" id="resenas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Opiniones reales</span>
+        <h2 class="section-title">Nuestros clientes hablan</h2>
+      </div>
+
+      <div class="reviews__banner">
+        <div class="reviews__banner-left">
+          <div class="reviews__big-score">4.2</div>
+          <div class="reviews__banner-meta">
+            <div class="stars">
+              <span class="star star--full">★</span>
+              <span class="star star--full">★</span>
+              <span class="star star--full">★</span>
+              <span class="star star--full">★</span>
+              <span class="star star--half">★</span>
+            </div>
+            <span>Basado en <strong>44 reseñas</strong> de Google</span>
+            <a href="https://www.google.com/search?q=Cerrajeria+Victor+24h" target="_blank" rel="noopener noreferrer" class="reviews__google-link">Ver reseñas en Google →</a>
+          </div>
+        </div>
+        <div class="reviews__bars">
+          <div class="rating-bar"><span>5★</span><div class="bar"><div class="bar__fill" style="width:60%"></div></div><span>60%</span></div>
+          <div class="rating-bar"><span>4★</span><div class="bar"><div class="bar__fill" style="width:20%"></div></div><span>20%</span></div>
+          <div class="rating-bar"><span>3★</span><div class="bar"><div class="bar__fill" style="width:10%"></div></div><span>10%</span></div>
+          <div class="rating-bar"><span>2★</span><div class="bar"><div class="bar__fill" style="width:5%"></div></div><span>5%</span></div>
+          <div class="rating-bar"><span>1★</span><div class="bar"><div class="bar__fill" style="width:5%"></div></div><span>5%</span></div>
+        </div>
+      </div>
+
+      <div class="reviews__grid">
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar">MG</div>
+            <div>
+              <strong>María G.</strong>
+              <div class="stars stars--sm">★★★★★</div>
+            </div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/768px-Google_%22G%22_logo.svg.png" alt="Google" class="review-card__google" width="18" height="18" />
+          </div>
+          <p>"Llegaron en 10 minutos a las 2 de la madrugada. Me quedé sin llaves y en menos de un cuarto de hora ya estaba en casa. Muy profesionales y sin destrozar la cerradura."</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar" style="background:#1A3A6E">JR</div>
+            <div>
+              <strong>José R.</strong>
+              <div class="stars stars--sm">★★★★★</div>
+            </div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/768px-Google_%22G%22_logo.svg.png" alt="Google" class="review-card__google" width="18" height="18" />
+          </div>
+          <p>"Cambié todas las cerraduras del piso nuevo. Muy buen precio, trabajo limpio y rápido. Me dieron garantía por escrito. Los recomiendo sin duda."</p>
+        </div>
+
+        <div class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__avatar" style="background:#2d6a2d">AL</div>
+            <div>
+              <strong>Ana L.</strong>
+              <div class="stars stars--sm">★★★★<span style="color:#ddd">★</span></div>
+            </div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/768px-Google_%22G%22_logo.svg.png" alt="Google" class="review-card__google" width="18" height="18" />
+          </div>
+          <p>"Vinieron a reparar la persiana del local que no subía. Rápido y económico. La persiana funciona perfectamente. Guardaré el número para cuando lo necesite."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPA / UBICACIÓN -->
+  <section class="location" id="ubicacion">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">¿Dónde estamos?</span>
+        <h2 class="section-title">Cobertura en España</h2>
+        <p class="section-subtitle">Atendemos urgencias en toda España. Consulta disponibilidad en tu zona.</p>
+      </div>
+
+      <div class="location__inner">
+        <div class="location__info">
+          <div class="contact-item">
+            <div class="contact-item__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <strong>Teléfono 24h</strong>
+              <a href="tel:+34911234567" class="contact-item__value">+34 911 234 567</a>
+              <span class="contact-item__note">Disponible todos los días</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon contact-item__icon--green">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.556 4.115 1.528 5.84L.057 23.428a.5.5 0 00.515.622l5.786-1.516A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.378l-.36-.214-3.733.979.996-3.636-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+            </div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="#whatsapp-link" class="contact-item__value" id="contact-whatsapp-btn">Enviar mensaje</a>
+              <span class="contact-item__note">Respuesta en minutos</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon contact-item__icon--blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div>
+              <strong>Web</strong>
+              <a href="https://www.24hcerrajero.es" target="_blank" rel="noopener noreferrer" class="contact-item__value">www.24hcerrajero.es</a>
+              <span class="contact-item__note">Más información</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item__icon contact-item__icon--fb">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </div>
+            <div>
+              <strong>Facebook</strong>
+              <a href="https://www.facebook.com/24hcerrajero.es" target="_blank" rel="noopener noreferrer" class="contact-item__value">@24hcerrajero.es</a>
+              <span class="contact-item__note">Síguenos en redes</span>
+            </div>
+          </div>
+
+          <a href="tel:+34911234567" class="btn btn--primary btn--full">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Llamar ahora – Urgencias 24h
+          </a>
+        </div>
+
+        <!-- MAPA ANIMADO + EMBED -->
+        <div class="location__map-col">
+
+          <!-- Tarjeta animada (tilt 3D + expand) -->
+          <div class="lmap-wrapper" id="lmap-wrapper">
+            <div class="lmap-card" id="lmap-card">
+
+              <!-- Capa de fondo: SVG calles (visible al expandir) -->
+              <div class="lmap-streets" id="lmap-streets" aria-hidden="true">
+                <div class="lmap-streets__bg"></div>
+                <svg class="lmap-streets__svg" viewBox="0 0 360 280" preserveAspectRatio="none">
+                  <!-- Calles principales horizontales -->
+                  <line class="lmap-road lmap-road--main" x1="0" y1="98" x2="360" y2="98" style="--d:.2s"/>
+                  <line class="lmap-road lmap-road--main" x1="0" y1="182" x2="360" y2="182" style="--d:.3s"/>
+                  <!-- Calles principales verticales -->
+                  <line class="lmap-road lmap-road--main lmap-road--v" x1="108" y1="0" x2="108" y2="280" style="--d:.4s"/>
+                  <line class="lmap-road lmap-road--main lmap-road--v" x1="252" y1="0" x2="252" y2="280" style="--d:.5s"/>
+                  <!-- Calles secundarias horizontales -->
+                  <line class="lmap-road lmap-road--sec" x1="0" y1="56" x2="360" y2="56" style="--d:.6s"/>
+                  <line class="lmap-road lmap-road--sec" x1="0" y1="140" x2="360" y2="140" style="--d:.65s"/>
+                  <line class="lmap-road lmap-road--sec" x1="0" y1="224" x2="360" y2="224" style="--d:.7s"/>
+                  <!-- Calles secundarias verticales -->
+                  <line class="lmap-road lmap-road--sec lmap-road--v" x1="54" y1="0" x2="54" y2="280" style="--d:.6s"/>
+                  <line class="lmap-road lmap-road--sec lmap-road--v" x1="162" y1="0" x2="162" y2="280" style="--d:.65s"/>
+                  <line class="lmap-road lmap-road--sec lmap-road--v" x1="306" y1="0" x2="306" y2="280" style="--d:.7s"/>
+                </svg>
+
+                <!-- Edificios -->
+                <div class="lmap-building" style="top:40%;left:10%;width:14%;height:18%;--d:.5s"></div>
+                <div class="lmap-building" style="top:15%;left:34%;width:11%;height:14%;--d:.6s"></div>
+                <div class="lmap-building" style="top:68%;left:74%;width:17%;height:17%;--d:.7s"></div>
+                <div class="lmap-building" style="top:20%;right:9%;width:10%;height:24%;--d:.55s"></div>
+                <div class="lmap-building" style="top:54%;left:5%;width:8%;height:11%;--d:.65s"></div>
+                <div class="lmap-building" style="top:8%;left:74%;width:13%;height:10%;--d:.75s"></div>
+
+                <!-- Pin central -->
+                <div class="lmap-pin" id="lmap-pin">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" fill="#34D399"/>
+                    <circle cx="12" cy="9" r="2.5" fill="white"/>
+                  </svg>
+                </div>
+
+                <!-- Gradiente inferior -->
+                <div class="lmap-streets__fade"></div>
+              </div>
+
+              <!-- Patrón de cuadrícula (visible en colapsado) -->
+              <div class="lmap-grid" id="lmap-grid" aria-hidden="true">
+                <svg width="100%" height="100%">
+                  <defs>
+                    <pattern id="lmap-grid-pat" width="20" height="20" patternUnits="userSpaceOnUse">
+                      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" stroke-width="0.5"/>
+                    </pattern>
+                  </defs>
+                  <rect width="100%" height="100%" fill="url(#lmap-grid-pat)"/>
+                </svg>
+              </div>
+
+              <!-- Contenido de la tarjeta -->
+              <div class="lmap-content">
+                <!-- Arriba: icono mapa + badge Live -->
+                <div class="lmap-top">
+                  <div class="lmap-icon" id="lmap-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+                      <line x1="9" x2="9" y1="3" y2="18"/>
+                      <line x1="15" x2="15" y1="6" y2="21"/>
+                    </svg>
+                  </div>
+                  <div class="lmap-badge">
+                    <span class="lmap-dot"></span>
+                    <span>Live</span>
+                  </div>
+                </div>
+
+                <!-- Abajo: nombre + coordenadas + línea -->
+                <div class="lmap-bottom">
+                  <h3 class="lmap-location" id="lmap-location">España</h3>
+                  <p class="lmap-coords" id="lmap-coords">Dirección por confirmar</p>
+                  <div class="lmap-line" id="lmap-line"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hint "Haz clic para ver mapa real" -->
+            <p class="lmap-hint" id="lmap-hint">Haz clic para ver el mapa real</p>
+          </div>
+
+          <!-- Embed Google Maps (aparece al expandir) -->
+          <div class="lmap-embed-wrapper" id="lmap-embed-wrapper">
+            <div class="lmap-embed-placeholder" id="lmap-embed-placeholder">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <p>Mapa disponible cuando se confirme la dirección</p>
+            </div>
+            <iframe
+              id="google-map"
+              class="lmap-iframe lmap-iframe--hidden"
+              title="Ubicación Cerrajería Víctor"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <button class="lmap-embed-close" id="lmap-embed-close" aria-label="Cerrar mapa">✕ Cerrar mapa</button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="cta-section">
+    <div class="container cta-section__inner">
+      <div class="cta-section__text">
+        <h2>¿Tienes una urgencia ahora mismo?</h2>
+        <p>No esperes más. Nuestro equipo está listo para ayudarte en minutos.</p>
+      </div>
+      <div class="cta-section__actions">
+        <a href="tel:+34911234567" class="btn btn--primary btn--lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.64A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          Llamar ahora
+        </a>
+        <a href="#whatsapp-link" class="btn btn--whatsapp btn--lg" id="cta-whatsapp-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.556 4.115 1.528 5.84L.057 23.428a.5.5 0 00.515.622l5.786-1.516A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.015-1.378l-.36-.214-3.733.979.996-3.636-.234-.374A9.818 9.818 0 1112 21.818z"/></svg>
+          WhatsApp Urgencia
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--footer" aria-label="Cerrajería Víctor inicio">
+          <div class="logo__icon logo__icon--sm">
+            <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M30 4C16.7 4 6 14.7 6 28c0 7.8 3.6 14.7 9.2 19.3L6 56h12l3-6h4l3 6h12V44.8C45.8 40.5 48 34.5 48 28c0-13.3-10.7-24-18-24z" fill="#CC1A1A"/>
+              <text x="50%" y="36" dominant-baseline="middle" text-anchor="middle" font-family="Inter,sans-serif" font-weight="900" font-size="20" fill="#fff">V</text>
+            </svg>
+          </div>
+          <div class="logo__text">
+            <span class="logo__name logo__name--footer">Cerrajería <strong>Víctor</strong></span>
+            <span class="logo__badge">24 HORAS</span>
+          </div>
+        </a>
+        <p class="footer__tagline">Tu cerrajero de confianza en España.<br/>Disponibles las 24 horas, todos los días del año.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Cerrajero 24 Horas</a></li>
+          <li><a href="#servicios">Reparación de Persianas</a></li>
+          <li><a href="#servicios">Cierres y Estructuras</a></li>
+          <li><a href="#servicios">Duplicado de Llaves</a></li>
+          <li><a href="#servicios">Cajas Fuertes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="tel:+34911234567">+34 911 234 567</a></li>
+          <li><a href="https://www.24hcerrajero.es" target="_blank" rel="noopener">www.24hcerrajero.es</a></li>
+          <li><a href="https://www.facebook.com/24hcerrajero.es" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© 2024 Cerrajería Víctor 24h. Todos los derechos reservados.</p>
+        <p><a href="https://www.24hcerrajero.es" target="_blank" rel="noopener">www.24hcerrajero.es</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
