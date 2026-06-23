@@ -12,10 +12,10 @@
     whatsapp1:      '34632674438',
     whatsapp2:      '34603530541',
     whatsappMsg:    'Hola, necesito un cerrajero urgente. ¿Pueden ayudarme?',
-    fbUrl:          'https://www.facebook.com/24hcerrajero.es',
-    locationName:   'España',
-    locationCoords: 'Dirección por confirmar',
-    mapEmbedUrl:    '',
+    email:          'cerrajerosbarcelona483@gmail.com',
+    locationName:   'Badalona, Barcelona',
+    locationCoords: 'Rafael de Casanova 2, 08913',
+    mapEmbedUrl:    'https://maps.google.com/maps?q=Rafael+de+Casanova+2+Badalona+08913&output=embed&z=16&hl=es',
   };
 
   /* ---- WhatsApp URL builder ---- */
