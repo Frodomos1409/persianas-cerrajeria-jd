@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://persianas-cerrajeria-jd.vercel.app/sitemap.xml
