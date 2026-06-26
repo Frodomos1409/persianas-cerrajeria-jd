@@ -1545,8 +1545,67 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   background-clip: text;
   margin-bottom: 8px;
 }
-.cta-section__text p { color: rgba(201,168,76,.7); font-size: 1rem; }
+.cta-section__text p { color: rgba(201,168,76,.7); font-size: 1rem; margin-bottom: 6px; }
+.cta-section__subtext { font-size: .85rem !important; color: rgba(201,168,76,.5) !important; }
 .cta-section__actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+/* ===================================
+   PAIN / AGITACIÓN
+   =================================== */
+.pain {
+  padding: 64px 0;
+  background: var(--black-soft);
+  border-top: 1px solid var(--dark-border);
+  border-bottom: 1px solid var(--dark-border);
+}
+.pain__inner {
+  display: flex;
+  gap: 64px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.pain__block {
+  flex: 1;
+  min-width: 280px;
+}
+.pain__text {
+  font-size: 1.1rem;
+  color: var(--muted-light);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+.pain__text--highlight {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--gold-light);
+  margin-bottom: 16px;
+}
+.pain__badges {
+  flex: 1;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.pain__badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--black-card);
+  border: 1px solid var(--dark-border);
+  border-radius: var(--radius);
+  padding: 14px 20px;
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--off-white);
+}
+.pain__badge-icon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+@media (max-width: 768px) {
+  .pain__inner { flex-direction: column; gap: 32px; }
+}
 
 /* ===================================
    FOOTER
